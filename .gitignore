@@ -1,0 +1,32 @@
+# Secrets and environment variables
+.env
+*.env
+!*.env.example
+
+# Submission archive
+submission.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

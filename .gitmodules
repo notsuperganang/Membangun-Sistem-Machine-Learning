@@ -1,0 +1,9 @@
+[submodule "Membangun_model"]
+	path = Membangun_model
+	url = https://github.com/notsuperganang/Model_MSML_GanangSetyoHadi.git
+[submodule "Eksperimen_SML_GanangSetyoHadi"]
+	path = Eksperimen_SML_GanangSetyoHadi
+	url = https://github.com/notsuperganang/Eksperimen_SML_GanangSetyoHadi.git
+[submodule "Workflow_CI"]
+	path = Workflow_CI
+	url = https://github.com/notsuperganang/Workflow-CI.git
